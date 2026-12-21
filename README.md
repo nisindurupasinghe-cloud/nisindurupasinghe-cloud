@@ -112,7 +112,7 @@ const nisindu = {
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nisindurupasinghe-cloud&bg_color=0D1117&color=D8B4FE&line=9D4EDD&point=FFFFFF&area=true&area_color=9D4EDD&hide_border=true&custom_title=Contribution%20Graph&title_color=D8B4FE" alt="Activity graph" width="100%"/>
+<img src="https://raw.githubusercontent.com/nisindurupasinghe-cloud/nisindurupasinghe-cloud/output/activity-graph.svg" alt="Activity graph" width="100%"/>
 
 </div>
 
@@ -154,4 +154,4 @@ Uncomment this block and replace YOUR-REPO-NAME with real repository names.
 
 </div>
 
-<img src="https://raw.githubusercontent.com/nisindurupasinghe-cloud/nisindurupasinghe-cloud/output/activity-graph.svg" alt="Activity graph" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,50:5A2FA0,100:1E1B2E&height=100&section=footer" width="100%"/>
