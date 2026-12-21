@@ -154,4 +154,4 @@ Uncomment this block and replace YOUR-REPO-NAME with real repository names.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,50:5A2FA0,100:1E1B2E&height=100&section=footer" width="100%"/>
+<img src="https://raw.githubusercontent.com/nisindurupasinghe-cloud/nisindurupasinghe-cloud/output/activity-graph.svg" alt="Activity graph" width="100%"/>
