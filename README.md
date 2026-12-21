@@ -1,15 +1,18 @@
-<div align="center"> 
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B2E,100:9D4EDD&height=200&section=header&text=Nisindu%20Rupasinghe&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20Undergraduate%20%E2%80%A2%20Tech%20Enthusiast&descAlignY=55&descSize=18&descColor=D8B4FE" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B2E,50:5A2FA0,100:9D4EDD&height=220&section=header&text=Nisindu%20Rupasinghe&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20Undergraduate%20%E2%80%A2%20Tech%20Enthusiast&descAlignY=58&descSize=18&descColor=D8B4FE" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=D8B4FE&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Nisindu+%F0%9F%91%8B;Architecting+hardware+and+software;Computer+Engineering+%40+KDU;Always+learning%2C+Always+shipping" />
+<a href="https://github.com/nisindurupasinghe-cloud">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=D8B4FE&center=true&vCenter=true&repeat=true&width=650&lines=Hi+there%2C+I'm+Nisindu+%F0%9F%91%8B;Architecting+hardware+and+software;Full-stack+%7C+Embedded+%7C+AI%2FML;Computer+Engineering+%40+KDU;Always+learning%2C+Always+shipping+%F0%9F%9A%80" alt="Typing animation" />
 </a>
 
-<br/>
+<br/><br/>
 
-<img src="https://img.shields.io/badge/📍_Location-Colombo,Sri_Lanka-9D4EDD?style=for-the-badge&labelColor=1E1B2E"/>  
+<img src="https://img.shields.io/badge/📍_Location-Colombo,_Sri_Lanka-9D4EDD?style=for-the-badge&labelColor=1E1B2E"/>
 <img src="https://img.shields.io/badge/🎓_Status-Computing_Undergraduate-9D4EDD?style=for-the-badge&labelColor=1E1B2E"/>
+<br/>
+<img src="https://komarev.com/ghpvc/?username=nisindurupasinghe-cloud&label=Profile%20Views&color=9D4EDD&style=for-the-badge&labelColor=1E1B2E"/>
+<img src="https://img.shields.io/github/followers/nisindurupasinghe-cloud?style=for-the-badge&logo=github&color=9D4EDD&labelColor=1E1B2E"/>
 
 </div>
 
@@ -17,11 +20,26 @@
 
 ## 👨‍💻&nbsp; About Me
 
-- 🔭 &nbsp;Full-stack web platforms, smart management applications, and embedded hardware circuits.
-- 🌱 &nbsp;Deepening my skills in Mobile architecture, backend databases, and integrating AI/ML models into software systems. 
-- 🤝 &nbsp;Open to collaborating on Web applications, hardware/IoT systems, and impactful open-source projects.            
-- ⚡ &nbsp;Fun fact: I like turning half-finished side projects into actual working products
-- 📫 &nbsp;Reach me at **nisindurupasinghe@gmail.com** 
+```javascript
+const nisindu = {
+  name: "Nisindu Rupasinghe",
+  role: "Computer Engineering Undergraduate @ KDU",
+  location: "Colombo, Sri Lanka 🇱🇰",
+  focus: ["Full-stack Web", "Embedded / IoT", "AI & ML Integration"],
+  currentlyLearning: ["Mobile architecture", "Backend databases", "ML in production"],
+  openToCollaborating: ["Web applications", "Hardware / IoT systems", "Open-source projects"],
+  funFact: "I turn half-finished side projects into actual working products ⚡",
+  reachMe: "nisindurupasinghe@gmail.com"
+};
+```
+
+<div align="center">
+
+| 🌐 **Web** | 🔌 **Hardware** | 🤖 **AI / ML** |
+|:---:|:---:|:---:|
+| Full-stack platforms & smart management apps | Embedded circuits & IoT systems | Integrating models into real software |
+
+</div>
 
 <br/>
 
@@ -31,33 +49,90 @@
 
 **Languages**
 <br/>
-<img src="https://skillicons.dev/icons?i=cpp,java,python,php,js,html,css&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,php,js,ts,html,css,bash&theme=dark"/>
 
 <br/><br/>
 
-**Frameworks & Platforms**
+**Frontend & Mobile**
 <br/>
-<img src="https://skillicons.dev/icons?i=react,mysql,arduino&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,flutter,dart&theme=dark"/>
+
+<br/><br/>
+
+**Backend & Databases**
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,mysql,mongodb,postgres,firebase&theme=dark"/>
+
+<br/><br/>
+
+**Embedded & IoT**
+<br/>
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark"/>
+<br/>
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
+<img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white"/>
+
+<br/><br/>
+
+**AI / Machine Learning**
+<br/>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv&theme=dark"/>
 
 <br/><br/>
 
 **Design & Tools**
 <br/>
-<img src="https://skillicons.dev/icons?i=figma,ps,pr,vscode,git,github&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=figma,ps,pr,vscode,git,github,docker,linux,postman,vercel&theme=dark"/>
 
 </div>
 
 <br/>
 
-## 📈&nbsp; Activity Graph
+## 📊&nbsp; GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nisindurupasinghe-cloud&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=D8B4FE&line=9D4EDD&point=FFFFFF&area=true&area_color=9D4EDD" width="100%"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=nisindurupasinghe-cloud&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D8B4FE&icon_color=9D4EDD&text_color=C9D1D9&include_all_commits=true&count_private=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nisindurupasinghe-cloud&layout=compact&hide_border=true&bg_color=0D1117&title_color=D8B4FE&text_color=C9D1D9"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=nisindurupasinghe-cloud&theme=dark&hide_border=true&background=0D1117&ring=9D4EDD&fire=D8B4FE&currStreakLabel=D8B4FE&sideLabels=D8B4FE&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF"/>
 
 </div>
 
 <br/>
+
+## 📈&nbsp; Contribution Activity
+
+<div align="center">
+
+<!-- Reliable: generated by a GitHub Action in your own repo (see .github/workflows/snake.yml) -->
+<img src="https://raw.githubusercontent.com/nisindurupasinghe-cloud/nisindurupasinghe-cloud/output/github-snake-dark.svg" alt="Contribution snake" width="100%"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nisindurupasinghe-cloud&bg_color=0D1117&color=D8B4FE&line=9D4EDD&point=FFFFFF&area=true&area_color=9D4EDD&hide_border=true&custom_title=Contribution%20Graph&title_color=D8B4FE" alt="Activity graph" width="100%"/>
+
+</div>
+
+<br/>
+
+<!--
+## 🚀&nbsp; Featured Projects
+Uncomment this block and replace YOUR-REPO-NAME with real repository names.
+
+<div align="center">
+
+<a href="https://github.com/nisindurupasinghe-cloud/YOUR-REPO-NAME">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nisindurupasinghe-cloud&repo=YOUR-REPO-NAME&hide_border=true&bg_color=0D1117&title_color=D8B4FE&icon_color=9D4EDD&text_color=C9D1D9"/>
+</a>
+<a href="https://github.com/nisindurupasinghe-cloud/YOUR-REPO-NAME-2">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nisindurupasinghe-cloud&repo=YOUR-REPO-NAME-2&hide_border=true&bg_color=0D1117&title_color=D8B4FE&icon_color=9D4EDD&text_color=C9D1D9"/>
+</a>
+
+</div>
+-->
 
 ## 📬&nbsp; Connect With Me
 
@@ -73,10 +148,10 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 
-</div>
+<br/><br/>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,100:1E1B2E&height=100&section=footer" width="100%"/>
+<i>"Make it work, make it right, make it fast."</i> ✨
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,50:5A2FA0,100:1E1B2E&height=100&section=footer" width="100%"/>
